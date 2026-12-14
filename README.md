@@ -1,4 +1,4 @@
-### Royi｜做 AI 工具，也记录它们怎么找到第一批用户
+### Royi｜ AI 实践真知分享。
 
 我做过出海 AI 产品的 GTM，现在把自己工作里反复遇到的问题做成小软件和创作工具，再用录屏讲清楚它们怎么用。东西都在 [royi.one](https://royi.one)。
 
@@ -12,7 +12,6 @@
 📫 联系我：
 - 📧 kittenyi0728@gmail.com
 - 𝕏 [@ktyiiii](https://x.com/ktyiiii)
-- 小红书：脆Ro
 
 #### 可以直接装来用的
 
