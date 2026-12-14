@@ -1,14 +1,18 @@
-### Royi
+### Royi｜做 AI 工具，也记录它们怎么找到第一批用户
 
-做 AI 工具，也讲怎么用。
+我做过出海 AI 产品的 GTM，现在把自己工作里反复遇到的问题做成小软件和创作工具，再用录屏讲清楚它们怎么用。东西都在 [royi.one](https://royi.one)。
 
-I build AI tools, and teach how to actually use them.
+**最近在做 · [册 Roster](https://github.com/Kittenyi/roster)**
+全屏工作时，点开桌面角落的「册」，记下一句话，再回到手上的事。macOS 桌面待办，有安装包。
+[看 15 秒演示](https://royi.one/skills/roster/?utm_source=github&utm_content=profile) · [下载 Mac 版](https://github.com/Kittenyi/roster/releases/latest)
 
-工具的价值在于每天真的会用一次，不在功能列表有多长。这里的项目按这个标准挑：一次命令跑完，交付物能验证，不依赖外部服务。
+**我怎么做内容**
+从自己的口播原片里选帧、拟标题、排成小红书封面。[看封面工作台](https://github.com/Kittenyi/royi-cover-studio)
 
-个人站 → **[royi-labook.vercel.app](https://royi-labook.vercel.app)**
-
----
+📫 联系我：
+- 📧 kittenyi0728@gmail.com
+- 𝕏 [@ktyiiii](https://x.com/ktyiiii)
+- 小红书：脆Ro
 
 #### 可以直接装来用的
 
@@ -23,21 +27,10 @@ I build AI tools, and teach how to actually use them.
 
 #### 在线能玩的
 
-- **[Game-CoinLife](https://github.com/Kittenyi/Game-CoinLife)** — 像素风币圈模拟游戏，七天走完一个新币的一生 · [在线玩](https://game-coin-life.vercel.app)
-- **[Mushi_social](https://github.com/Kittenyi/Mushi_social)** — 基于地图的 Web3 社交 PWA，按位置找灵魂相似的人 · [打开](https://mushi-social.vercel.app)
-- **[polyhub-pro](https://github.com/Kittenyi/polyhub-pro)** — Polymarket 聪明钱看板：市场热度、排行榜、归因分析
-- **[royi-cover-app](https://github.com/Kittenyi/royi-cover-app)** — 小红书封面工作台网页版
+- **[CoinLife](https://github.com/Kittenyi/Game-CoinLife)** — 像素风币圈模拟游戏，七天走完一个新币的一生 · [在线玩](https://trade-is-a-game.vercel.app)
+- **[Mushi Social](https://github.com/Kittenyi/Mushi_social)** — 基于地图的 Web3 社交 PWA，按位置找灵魂相似的人 · [打开](https://mushi-social.vercel.app)
+- **[PolyHub Pro](https://github.com/Kittenyi/polyhub-pro)** — Polymarket 聪明钱看板：市场热度、排行榜、归因分析 · [打开](https://polyhub-pro.onrender.com)
 
-#### 技术
+[更多项目 →](https://github.com/Kittenyi?tab=repositories)
 
-`TypeScript` `Python` `Astro` `Next.js` `React`
-
-Vercel 部署，Postgres 存数据。
-
-#### 写作
-
-口播视频为主，讲 AI 工具怎么真的用起来。成片控制在四分钟以内。
-
----
-
-做点比自己更大的事。
+*Do something bigger than yourself.*
