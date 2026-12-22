@@ -1,37 +1,44 @@
-# Royi · AI 解决方案销售 / 海外 BD
+# 嗨，我是 Royi 👋
 
-我在 Kapibala AI 负责拉美和东南亚市场，推动公司首个海外 AI 语音外呼客户从陌生开发、PoC、重新定价走到批量交付。此前做过新能源政企大客户商务。
+独立开发者，写点小软件，也录视频。平时做东西的起点很简单，自己每天都要重复的事，能不能少点几下？
 
-现在关注 **MaaS（模型即服务）销售**。我喜欢和客户一起听一通真实电话，再讨论该选哪个模型、怎么验收，以及多花一块钱能换来什么。
+[royi.one](https://royi.one/) · [𝕏 @ktyiiii](https://x.com/ktyiiii) · [kittenyi0728@gmail.com](mailto:kittenyi0728@gmail.com)
 
-[个人经历](https://royi.one/about) · [Royi Labook](https://royi.one/) · [Email](mailto:kittenyi0728@gmail.com) · [𝕏 @ktyiiii](https://x.com/ktyiiii)
+### [册 Roster](https://github.com/Kittenyi/roster) · 藏在屏幕角落的 macOS 待办
 
-## 客户说了「好」，他答应的到底是哪一句？
+全屏工作的时候突然想起一件事，等我切到待办软件、选好日期，再切回来，刚才的思路也断了。
 
-在巴西葡语外呼项目里，我和销售核对了 **27 通有争议的高意向电话，其中 9 通被高估**。这是销售挑出来的争议样本，不能用来推算整体误判率。
+所以我把它做成了桌面角落的一枚「册」字球。按下 `⌥ ⇧ Space`，写一句 `周五 交设计稿`，日期就排好了。平时合上，只留一个字。用 Tauri 和 Vue 3 做的，数据留在本机。
 
-有一通，AI 刚说完「我先简单介绍一下」，对方就回了句「好」。下一句「能把报价发到 WhatsApp 吗？」还没播出来，后台却已经把整段话记进了对话历史。模型读完记录，判断对方同意跟进。
+[看演示](https://royi.one/skills/roster/) · [下载 Mac 版](https://github.com/Kittenyi/roster/releases/latest)
 
-这件事改变了我看 PoC 的顺序。先听客户听到了什么，再看系统记了什么，最后问接手的销售愿不愿意跟进。
+### [封面工作台](https://github.com/Kittenyi/royi-cover-studio) · 从自己的口播里挑一帧
 
-[读完整复盘和验收清单 →](https://github.com/Kittenyi/Kittenyi/blob/main/voice-poc.md)
+做视频封面，最费眼睛的一步是拖着进度条找一张表情自然的脸。我做了两个版本。网页版可以自己选帧、改标题、排成 3:4，视频留在浏览器里。用 Agent 的时候，直接让它先挑两个时间点给我选。
 
-## 我怎么判断一个模型值不值得买
+[拿一段视频试试](https://royi.one/skills/cover-studio) · [安装 Skill](https://github.com/Kittenyi/royi-cover-studio#安装)
 
-我把从应用交付往下追的问题，和 GPT-6.3 Astra 一起整理成了[《从 0 到 1 看懂 MaaS》](https://royi.one/book/maas/)。
+### [PolyHub](https://github.com/Kittenyi/polyhub-pro) · 从四个排行榜到一张钱包画像卡
 
-| 客户的问题 | 我的判断 |
+第一版做了满屏图表，用着用着发现，真想发给朋友看的只有一张卡片。现在输入一个 Polymarket 地址，就能看到这个钱包常买什么、什么价位入场、手里还拿着什么。
+
+我在胜率旁边留了一个很小的数字，已平仓笔数。赢了 4 笔和赢了 400 笔，都可能写成 80%。
+
+[看画像卡和改版过程](https://royi.one/article/polymarket)
+
+### 写给自己用的 Agent Skills
+
+| 项目 | 我怎么用 |
 | --- | --- |
-| [语音更自然，为什么还要拆成三段？](https://royi.one/book/maas/#ch-five-solutions) | 报价读错了，能不能在说出口前拦住？这会改变我对语音架构的选择。 |
-| [模型更准，慢一秒值得吗？](https://royi.one/book/maas/#ch-poc-playbook-s3) | 用同一批样本比准确率，再看有多少人愿意等到回答。 |
-| [每条线索到底多少钱？](https://royi.one/book/maas/#ch-roi-math) | 我用销售实际认领的合格线索数做分母，把线路、模型和人工复核一起算进去。 |
-| [流量翻十倍，先补什么？](https://royi.one/article/alibaba-ai-fullstack-arsenal) | 从高峰时的配额和账单看起，再按客户的研发能力选平台。 |
+| [idea-to-prototype](https://github.com/Kittenyi/idea-to-prototype) | 想法越写越大时，挑出第一版最值得做的那个动作。 |
+| [royi-taste](https://github.com/Kittenyi/royi-taste) | 把口播初稿和我实际说出口的话放在一起，记下我改了哪些表达。 |
+| [royi-skills](https://github.com/Kittenyi/royi-skills) | 把 PDF 拼成长图、给 Word 排版、做二维码，攒了六个日常小工具。 |
 
-## 我自己做的产品
+### 黑客松做的两个小实验
 
-- **[想法到原型](https://github.com/Kittenyi/idea-to-prototype)** · 把「我们想上 AI」拆成一次能验收的试点，附外呼线索筛选示例。
-- **[PolyHub](https://github.com/Kittenyi/polyhub-pro)** · 我砍掉了四个排行榜，留下[一张钱包画像卡](https://royi.one/article/polymarket)。每个标签都能查到原始数字。
-- **[册 Roster](https://github.com/Kittenyi/roster)** · 全屏工作时，记一句待办要切几次窗口？[看演示](https://royi.one/skills/roster/) · [下载 macOS 版](https://github.com/Kittenyi/roster/releases/latest)
-- **[封面工作台](https://github.com/Kittenyi/royi-cover-studio)** · 从口播视频里选帧、拟标题、排版。[在浏览器里试用](https://royi.one/skills/cover-studio)
+- [CoinLife](https://github.com/Kittenyi/Game-CoinLife) · 把一枚新币的一生压缩成七天，做成像素游戏。[在线玩](https://kittenyi.github.io/Game-CoinLife/)
+- [Mushi Social](https://github.com/Kittenyi/Mushi_social) · 连上钱包，看看自己会长成哪种蘑菇，再去地图上找邻居。[看作品](https://royi.one/article/mushi)
 
-更多实验 · [六个 Agent Skills](https://github.com/Kittenyi/royi-skills) · [中文写作](https://github.com/Kittenyi/royi-taste) · [CoinLife](https://github.com/Kittenyi/Game-CoinLife) · [Mushi Social](https://github.com/Kittenyi/Mushi_social)
+---
+
+以前在 Kapibala 做过海外 AI 业务。现在把做过的东西、踩过的坑和偶尔冒出来的想法写在 [Royi Labook](https://royi.one/articles)。
