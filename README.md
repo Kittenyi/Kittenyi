@@ -26,6 +26,14 @@
 
 [看画像卡和改版过程](https://royi.one/article/polymarket)
 
+### [AI Sales Toolkit](https://royi.one/works/sales-toolkit/) · 把一线销售经验做成能复用的工具
+
+以前跑海外 AI 语音方案，判断一个新供应商值不值得换，看的不是一次拨打便宜了多少，而是每条合格线索的成本。
+
+我把这套判断做成了 [sales-discovery](https://github.com/Kittenyi/sales-discovery)：把客户纪要交给 Codex，它先梳理需求、标出还缺的证据，再按同一口径算人工组和新方案的成本。同一套工具里还有调研 SOP、能在线试的 [Sales Discovery Agent](https://royi.one/tools/sales-discovery/) 和 MaaS 成本测算器。
+
+[看 AI Sales Toolkit](https://royi.one/works/sales-toolkit/) · [安装 Skill](https://github.com/Kittenyi/sales-discovery)
+
 ### 写给自己用的 Agent Skills
 
 | 项目 | 我怎么用 |
@@ -39,6 +47,14 @@
 - [CoinLife](https://github.com/Kittenyi/Game-CoinLife) · 把一枚新币的一生压缩成七天，做成像素游戏。[在线玩](https://kittenyi.github.io/Game-CoinLife/)
 - [Mushi Social](https://github.com/Kittenyi/Mushi_social) · 连上钱包，看看自己会长成哪种蘑菇，再去地图上找邻居。[看作品](https://royi.one/article/mushi)
 
+### 写的书
+
+- [《从 0 到 1 看懂 MaaS》](https://royi.one/book/maas/) · 给业务与商业化人的实战手册，从模型选型到客户扩量，按一笔企业订单的推进过程读懂 MaaS。
+- [《WorkBuddy 实战手册》](https://royi.one/book/workbuddy/) · 从入门到精通，一句话让 AI 帮你干活。
+- [《Vibe Coding 术语手册》](https://royi.one/book/vibehub/) · 59 个术语，把需求说清楚，AI 才能做对。
+
+都在 [royi.one/books](https://royi.one/books/)。
+
 ---
 
-以前在 Kapibala 做过海外 AI 业务。现在把做过的东西、踩过的坑和偶尔冒出来的想法写在 [Royi Labook](https://royi.one/articles)。
+以前在 Kapibala 做过海外 AI 业务。现在把做过的东西、踩过的坑和偶尔冒出来的想法写在 [Royi Labook](https://royi.one/articles)；也在打理 [Roversea](https://roversea.one)，一个 AI 账号与数字服务的自助小店。
