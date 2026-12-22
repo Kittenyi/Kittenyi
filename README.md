@@ -1,6 +1,6 @@
-# 嗨，我是 Royi 👋
+### Royi｜ AI 实践真知分享。
 
-独立开发者，写点小软件，也录视频。平时做东西的起点很简单，自己每天都要重复的事，能不能少点几下？
+我做过出海 AI 产品的 GTM，现在把自己工作里反复遇到的问题做成小软件和创作工具，再用录屏讲清楚它们怎么用。东西都在 [royi.one](https://royi.one)。
 
 [royi.one](https://royi.one/) · [𝕏 @ktyiiii](https://x.com/ktyiiii) · [kittenyi0728@gmail.com](mailto:kittenyi0728@gmail.com)
 
