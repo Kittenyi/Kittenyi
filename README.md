@@ -12,6 +12,14 @@
 
 [看演示](https://royi.one/skills/roster/) · [下载 Mac 版](https://github.com/Kittenyi/roster/releases/latest)
 
+### [AI Sales Toolkit](https://royi.one/works/sales-toolkit/) · 把一线销售经验做成能复用的工具
+
+以前跑海外 AI 语音方案，判断一个新供应商值不值得换，看的不是一次拨打便宜了多少，而是每条合格线索的成本。
+
+我把这套判断做成了 [sales-discovery](https://github.com/Kittenyi/sales-discovery)：把客户纪要交给 Codex，它先梳理需求、标出还缺的证据，再按同一口径算人工组和新方案的成本。同一套工具里还有调研 SOP、能在线试的 [Sales Discovery Agent](https://royi.one/tools/sales-discovery/) 和 MaaS 成本测算器。
+
+[看 AI Sales Toolkit](https://royi.one/works/sales-toolkit/) · [安装 Skill](https://github.com/Kittenyi/sales-discovery)
+
 ### [封面工作台](https://github.com/Kittenyi/royi-cover-studio) · 从自己的口播里挑一帧
 
 做视频封面，最费眼睛的一步是拖着进度条找一张表情自然的脸。我做了两个版本。网页版可以自己选帧、改标题、排成 3:4，视频留在浏览器里。用 Agent 的时候，直接让它先挑两个时间点给我选。
@@ -25,14 +33,6 @@
 我在胜率旁边留了一个很小的数字，已平仓笔数。赢了 4 笔和赢了 400 笔，都可能写成 80%。
 
 [看画像卡和改版过程](https://royi.one/article/polymarket)
-
-### [AI Sales Toolkit](https://royi.one/works/sales-toolkit/) · 把一线销售经验做成能复用的工具
-
-以前跑海外 AI 语音方案，判断一个新供应商值不值得换，看的不是一次拨打便宜了多少，而是每条合格线索的成本。
-
-我把这套判断做成了 [sales-discovery](https://github.com/Kittenyi/sales-discovery)：把客户纪要交给 Codex，它先梳理需求、标出还缺的证据，再按同一口径算人工组和新方案的成本。同一套工具里还有调研 SOP、能在线试的 [Sales Discovery Agent](https://royi.one/tools/sales-discovery/) 和 MaaS 成本测算器。
-
-[看 AI Sales Toolkit](https://royi.one/works/sales-toolkit/) · [安装 Skill](https://github.com/Kittenyi/sales-discovery)
 
 ### 写给自己用的 Agent Skills
 
