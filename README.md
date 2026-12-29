@@ -57,4 +57,4 @@
 
 ---
 
-以前在 Kapibala 做过海外 AI 业务。现在把做过的东西、踩过的坑和偶尔冒出来的想法写在 [Royi Labook](https://royi.one/articles)；也在打理 [Roversea](https://roversea.one)，一个 AI 账号与数字服务的自助小店。
+以前在 Kapibala 做过海外 AI 业务。现在把做过的东西、踩过的坑和偶尔冒出来的想法写在 [Royi Labook](https://royi.one/articles)；也在打理 [Roversea](https://roversea.one)，一个大模型商业观察与 AI 产业研究站（覆盖 10 个行业、468 家企业与 500 条产品线）。
