@@ -16,7 +16,7 @@
 
 以前跑海外 AI 语音方案，判断一个新供应商值不值得换，看的不是一次拨打便宜了多少，而是每条合格线索的成本。
 
-我把这套判断做成了 [sales-discovery](https://github.com/Kittenyi/sales-discovery)：把客户纪要交给 Codex，它先梳理需求、标出还缺的证据，再按同一口径算人工组和新方案的成本。同一套工具里还有调研 SOP、能在线试的 [Sales Discovery Agent](https://royi.one/tools/sales-discovery/) 和 MaaS 成本测算器。
+我把这套判断做成了 [sales-discovery](https://github.com/Kittenyi/sales-discovery)：把客户纪要交给 Codex，它先梳理需求、标出还缺的证据，再按同一口径算人工组和新方案的成本。同一套工具里还有调研 SOP、能在线试的 [Sales Discovery Demo](https://royi.one/tools/sales-discovery/) 和 MaaS 成本测算器。
 
 [看 AI Sales Toolkit](https://royi.one/works/sales-toolkit/) · [安装 Skill](https://github.com/Kittenyi/sales-discovery)
 
